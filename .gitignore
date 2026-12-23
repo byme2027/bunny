@@ -1,0 +1,8 @@
+node_modules
+dist
+.output
+.vercel
+.tanstack
+artifacts
+screenshots
+*.log
